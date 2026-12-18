@@ -1,9 +1,9 @@
-# Research Library
+# Icelandic Vision Lab Research Library
 
-Build a private, source-linked research library from your own core papers.
-Publish admin-cleaned clear text for search in a browser, through a read-only JSON API, or
-through an MCP client. Papers, extracts and project data are not included in
-the repository and are not served as original files.
+Build a private, source-linked research library from Icelandic Vision Lab's
+core papers. Publish admin-cleaned clear text for search in a browser, through
+a read-only JSON API, or through an MCP client. Papers, extracts and project
+data are not included in the repository and are not served as original files.
 
 ## Paper workflow
 
@@ -32,9 +32,14 @@ make setup
 ```
 
 Prepare a CSV containing at least `doi` and `title` columns, one paper per row,
-or a JSON manifest exported by this project.
-The [example list](examples/core-papers.csv) is a real, small illustrative
-starter set about open and reproducible research, not a systematic review.
+or a JSON manifest exported by this project. For Icelandic Vision Lab, start
+with [the IVL core-papers list](examples/ivl-core-papers.csv), containing 42
+publication records with DOI links on the [IVL publications page](https://visionlab.is/publication/).
+The list is a metadata-only snapshot dated 2026-12-18; DOI titles were checked
+against OpenAlex, and entries linked only as preprints are excluded. Review
+the source page before using the list as a definitive bibliography. The
+[open-science example list](examples/core-papers.csv) remains a small
+illustrative starter set, not a systematic review.
 Follow the [complete demo](docs/open-science-demo.md) to register all six
 papers and test PDF extraction, browser search, and MCP retrieval using one
 openly licensed paper. The CSV contains metadata only; the demo guide explains
